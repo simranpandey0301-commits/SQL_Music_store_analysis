@@ -51,4 +51,4 @@ The queries run against a music store schema with tables including:
 - `music_store_analysis_sql_query.sql` — all queries, organized by difficulty level with inline comments
 
 ---
-*Feel free to fork this project or suggest additional business questions worth exploring.*
+
